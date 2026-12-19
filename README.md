@@ -70,10 +70,10 @@ public class Cristhian {
 
 <div align="center">
 
-<a href="https://github.com/CristhianUser/Eccomerce---ViCkY"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=Eccomerce---ViCkY&theme=tokyonight&hide_border=true&border_radius=12" alt="ViCkY" /></a>
-<a href="https://github.com/CristhianUser/app-compartamos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=app-compartamos&theme=tokyonight&hide_border=true&border_radius=12" alt="App Compartamos" /></a>
-<a href="https://github.com/CristhianUser/System-College"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=System-College&theme=tokyonight&hide_border=true&border_radius=12" alt="System College" /></a>
-<a href="https://github.com/CristhianUser/security_and_cache"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=security_and_cache&theme=tokyonight&hide_border=true&border_radius=12" alt="Security and cache" /></a>
+<a href="https://github.com/CristhianUser/Eccomerce---ViCkY"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=Eccomerce---ViCkY&theme=tokyonight&hide_border=true&border_radius=12&v=2" alt="ViCkY" /></a>
+<a href="https://github.com/CristhianUser/app-compartamos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=app-compartamos&theme=tokyonight&hide_border=true&border_radius=12&v=2" alt="App Compartamos" /></a>
+<a href="https://github.com/CristhianUser/System-College"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=System-College&theme=tokyonight&hide_border=true&border_radius=12&v=2" alt="System College" /></a>
+<a href="https://github.com/CristhianUser/security_and_cache"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CristhianUser&repo=security_and_cache&theme=tokyonight&hide_border=true&border_radius=12&v=2" alt="Security and cache" /></a>
 
 </div>
 
